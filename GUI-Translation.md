@@ -8,3 +8,6 @@ The `ECUExec` class lives in the directory path `com\romraider`, so the new tran
 A translation property file with no language and locale in the filename is used when no specific language and locale file is present.
 
 ![i18n directory tree](https://www.romraider.com/uploads/RomRaider/i18n_tree.png)
+
+
+Once all of the existing property files have been translated, you may push them to your GitHub RomRaider repository fork and make a pull request to contribute them to the official repository.
