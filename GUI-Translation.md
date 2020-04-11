@@ -12,7 +12,6 @@ A translation property file with no language and locale in the filename is used 
 
 Once all of the existing property files have been translated, you may push them to your GitHub RomRaider repository fork and make a pull request to contribute them to the official repository.
 
-References:
-
-[ResourceBundle Tutorial](https://docs.oracle.com/javase/tutorial/i18n/resbundle/concept.html)
-[Properties File Syntax](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html)
+References:  
+[ResourceBundle Tutorial](https://docs.oracle.com/javase/tutorial/i18n/resbundle/concept.html)  
+[Properties File Syntax](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html)  
