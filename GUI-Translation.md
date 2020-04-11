@@ -15,3 +15,4 @@ Once all of the existing property files have been translated, you may push them 
 References:
 
 [ResourceBundle Tutorial](https://docs.oracle.com/javase/tutorial/i18n/resbundle/concept.html)
+[Properties File Syntax](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html)
