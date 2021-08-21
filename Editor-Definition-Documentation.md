@@ -7,9 +7,11 @@ Overview: 1D (?), 2D, 3D, Switch, BitwiseSwitch, Masked2DSwitchable
 Name, storage address, type, category, storagetype, userlevel, description
 ### Scaling
 units, expression, to_byte, format, fine_inc, course_inc
-##2D, 3D table properties
+
+## 2D, 3D table properties
 ### Axis definition
 X Axis, Y-Axis, Static X-Axis, Static Y-Axis
+
 ## Masked2DSwitchable Table
 ## Switch Table
 ## BitwiseSwitch Table
