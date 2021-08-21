@@ -1,0 +1,1 @@
+This page should hopefully contain information on how to create editor definitions in RomRaider.
