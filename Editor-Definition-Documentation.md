@@ -41,6 +41,6 @@ Properties: internalidaddress, internalidstring, xmlid, ecuid, year, market, mak
 # Checksums
 Validation, Correction, different types, etc.
 
-#Inheritance
+# Inheritance
 
 
